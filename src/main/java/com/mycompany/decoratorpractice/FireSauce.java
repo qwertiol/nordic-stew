@@ -15,11 +15,11 @@ public class FireSauce extends DishDecorator {
     
     @Override
     public String getDescription(){
-        return decoratedDish.getDescription() + " с огненным соусом";
+        return super.getDescription() + " с огненным соусом";
     }
     
     @Override
     public int getCost(){
-        return decoratedDish.getCost() + 10;
+        return super.getCost() + 10;
     }
 }

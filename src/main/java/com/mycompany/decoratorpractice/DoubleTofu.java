@@ -15,11 +15,11 @@ public class DoubleTofu extends DishDecorator {
     
     @Override
     public String getDescription(){
-        return decoratedDish.getDescription() + " с двойной порцией копченого тофу";
+        return super.getDescription() + " с двойной порцией копченого тофу";
     }
     
     @Override
     public int getCost(){
-        return decoratedDish.getCost() + 20;
+        return super.getCost() + 20;
     }
 }

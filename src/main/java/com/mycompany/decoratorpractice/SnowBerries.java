@@ -15,11 +15,11 @@ public class SnowBerries extends DishDecorator {
     
     @Override
     public String getDescription(){
-        return decoratedDish.getDescription() + " со снежными ягодами";
+        return super.getDescription() + " со снежными ягодами";
     }
     
     @Override
     public int getCost(){
-        return decoratedDish.getCost() + 6;
+        return super.getCost() + 6;
     }
 }

@@ -11,6 +11,6 @@ package com.mycompany.decoratorpractice;
 
 public class Main {
     public static void main(String[] args) {
-        OrderApp.main(args);  // запуск графического окна
+        OrderApp.main(args);
     }
 }

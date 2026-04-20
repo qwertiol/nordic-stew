@@ -15,11 +15,11 @@ public class Flatbread extends DishDecorator {
     
     @Override
     public String getDescription(){
-        return decoratedDish.getDescription() + " с нордской лепешкой";
+        return super.getDescription() + " с нордской лепешкой";
     }
     
     @Override
     public int getCost(){
-        return decoratedDish.getCost() + 7;
+        return super.getCost() + 7;
     }
 }
